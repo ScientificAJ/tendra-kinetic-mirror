@@ -1,0 +1,10 @@
+.DS_Store
+.vercel/
+.env*
+node_modules/
+qa/artifacts/
+*.mp4
+*.webm
+*.y4m
+*.wav
+*.har
